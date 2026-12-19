@@ -31,6 +31,12 @@ jobs:
             exit 1
           fi
 
+      - name: Verify release archive against the public manifest
+        shell: bash
+        run: |
+          digest=$(jq -er '.sha256 | select(test("^[0-9a-f]{64}$"))' metadata/l10n.json)
+          printf '%s  lgc_l10n.7z\n' "$digest" | sha256sum --check -
+
       - name: Upload to R2
         shell: bash
         env:

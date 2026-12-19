@@ -1,5 +1,5 @@
 {
-    "path": "https://dl.localizedkorabli.org/lateral/lgc/lgc_l10n.7z",
+    "path": "https://dl.localizedkorabli.org/lateral/lgc/lgc_l10n.7z?v=9448495fe20524f6",
     "version": "26.11.28",
     "supported_lgc_version": "26.02.00.1307",
     "supported_languages": [
@@ -43,5 +43,6 @@
             "id": "be",
             "name": "Беларуская"
         }
-    ]
+    ],
+    "sha256": "9448495fe20524f6d70be46e1c78c24ab62466ce2ec1f9cf33e92786e48d7765"
 }
